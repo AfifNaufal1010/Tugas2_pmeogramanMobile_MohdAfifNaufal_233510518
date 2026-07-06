@@ -1,0 +1,25 @@
+{
+  "expo": {
+    "name": "EduGuide Jadwal",
+    "slug": "eduguide-jadwal",
+    "version": "1.0.0",
+    "sdkVersion": "54.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0A1F14"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": { "supportsTablet": true },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#0A1F14"
+      }
+    },
+    "web": { "favicon": "./assets/favicon.png" }
+  }
+}
